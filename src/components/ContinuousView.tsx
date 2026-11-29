@@ -1,7 +1,23 @@
 import { useEffect, useRef } from 'react';
 import { useReader } from '../hooks/useReader';
+import { useReadalong } from '../hooks/useReadalong';
 import { store } from '../state/readerStore';
 import { HEADING_SCALE } from '../engine/layout';
+import { sliceByCp } from '../engine/grapheme';
+
+/** 段文本：正在发声的句子整句高亮（句级跟读） */
+function ParaText({ para, text }: { para: number; text: string }) {
+  const ra = useReadalong();
+  const act = ra.active;
+  if (!act || act.para !== para || text === '') return <>{text === '' ? ' ' : text}</>;
+  return (
+    <>
+      {sliceByCp(text, 0, act.cpStart)}
+      <span className="sentence-active">{sliceByCp(text, act.cpStart, act.cpEnd)}</span>
+      {sliceByCp(text, act.cpEnd, [...text].length)}
+    </>
+  );
+}
 
 /**
  * 连续阅读：整章段落顺序渲染、滚动阅读。
@@ -56,11 +72,11 @@ export function ContinuousView() {
               className="c-para c-heading"
               style={{ fontSize: fontSize * HEADING_SCALE }}
             >
-              {p.text || ' '}
+              <ParaText para={p.n} text={p.text || ' '} />
             </div>
           ) : (
             <div key={p.n} data-para={p.n} className={`c-para ${p.text === '' ? 'c-empty' : ''}`}>
-              {p.text === '' ? ' ' : p.text}
+              <ParaText para={p.n} text={p.text} />
             </div>
           ),
         )}

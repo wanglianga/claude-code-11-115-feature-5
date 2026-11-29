@@ -22,6 +22,13 @@ export function TopBar({
           目录
         </button>
         <button
+          className={drawer === 'listen' ? 'active' : ''}
+          onClick={() => onToggle('listen')}
+          title="句级跟读：本地 WAV 句片"
+        >
+          听书
+        </button>
+        <button
           className={drawer === 'bookmarks' ? 'active' : ''}
           onClick={() => onToggle('bookmarks')}
         >

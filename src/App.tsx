@@ -10,8 +10,10 @@ import { BookmarksPanel } from './components/BookmarksPanel';
 import { SettingsPanel } from './components/SettingsPanel';
 import { ImportPanel } from './components/ImportPanel';
 import { InspectPanel } from './components/InspectPanel';
+import { ReadalongBar } from './components/ReadalongBar';
+import { ReadalongPanel } from './components/ReadalongPanel';
 
-export type DrawerTab = 'toc' | 'bookmarks' | 'settings' | 'import' | null;
+export type DrawerTab = 'toc' | 'bookmarks' | 'settings' | 'import' | 'listen' | null;
 
 export default function App() {
   const s = useReader();
@@ -45,6 +47,7 @@ export default function App() {
   return (
     <div className="app">
       <TopBar drawer={drawer} onToggle={toggle} />
+      <ReadalongBar />
       <div className="main">
         {drawer && (
           <aside className="drawer">
@@ -52,6 +55,7 @@ export default function App() {
             {drawer === 'bookmarks' && <BookmarksPanel />}
             {drawer === 'settings' && <SettingsPanel />}
             {drawer === 'import' && <ImportPanel />}
+            {drawer === 'listen' && <ReadalongPanel />}
           </aside>
         )}
         <ReaderView />

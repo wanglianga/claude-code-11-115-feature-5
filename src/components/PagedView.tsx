@@ -1,4 +1,5 @@
 import { useReader } from '../hooks/useReader';
+import { useReadalong } from '../hooks/useReadalong';
 import { store } from '../state/readerStore';
 import { graphemeAt, sliceByCp } from '../engine/grapheme';
 import { HEADING_SCALE } from '../engine/layout';
@@ -7,7 +8,24 @@ import type { Line } from '../types';
 /** 渲染一行；若锚点落在本行，把锚点处的字素高亮为“同一文字” */
 function LineContent({ line }: { line: Line }) {
   const s = useReader();
+  const ra = useReadalong();
   if (line.empty) return <>&nbsp;</>;
+  // 句级跟读：正在发声的句子整句高亮（片段真的开始才会设置 active）
+  const act = ra.active;
+  if (act && act.para === line.para) {
+    const from = Math.max(line.cpStart, act.cpStart);
+    const to = Math.min(line.cpEnd, act.cpEnd);
+    if (from < to) {
+      const text = store.paraText(line.para);
+      return (
+        <>
+          {sliceByCp(text, line.cpStart, from)}
+          <span className="sentence-active">{sliceByCp(text, from, to)}</span>
+          {sliceByCp(text, to, line.cpEnd)}
+        </>
+      );
+    }
+  }
   const h = s.highlight;
   const inLine =
     h && h.para === line.para && (h.cp < line.cpEnd || (line.paraEnd && h.cp === line.cpEnd)) && h.cp >= line.cpStart;

@@ -1,0 +1,390 @@
+{
+  "bookId": "demo-shan-hai",
+  "format": 1,
+  "sentences": [
+    {
+      "id": "s0001",
+      "para": 1,
+      "cpStart": 0,
+      "cpEnd": 23,
+      "text": "序言：这是一本用来检验阅读器排版能力的示例书。",
+      "src": "audio/demo-shan-hai/s0001.wav"
+    },
+    {
+      "id": "s0002",
+      "para": 1,
+      "cpStart": 23,
+      "cpEnd": 34,
+      "text": "它不长，但处处是陷阱。",
+      "src": "audio/demo-shan-hai/s0002.wav"
+    },
+    {
+      "id": "s0003",
+      "para": 2,
+      "cpStart": 0,
+      "cpEnd": 42,
+      "text": "本书以 JSON 形式提供：每段有跨版本稳定的段落号，目录指向段落号，正文为纯文本。",
+      "src": "audio/demo-shan-hai/s0003.wav"
+    },
+    {
+      "id": "s0004",
+      "para": 3,
+      "cpStart": 0,
+      "cpEnd": 10,
+      "text": "第一章 排版的基本功",
+      "src": "audio/demo-shan-hai/s0004.wav"
+    },
+    {
+      "id": "s0005",
+      "para": 4,
+      "cpStart": 0,
+      "cpEnd": 13,
+      "text": "读书的位置不该系在页码上。",
+      "src": "audio/demo-shan-hai/s0005.wav"
+    },
+    {
+      "id": "s0006",
+      "para": 4,
+      "cpStart": 13,
+      "cpEnd": 44,
+      "text": "页码会随字号、行距、窗口宽窄而变化，它只是当前布局下的派生值；",
+      "src": "audio/demo-shan-hai/s0006.wav"
+    },
+    {
+      "id": "s0007",
+      "para": 4,
+      "cpStart": 44,
+      "cpEnd": 63,
+      "text": "真正稳定的是“第几段、段内第几个字”。",
+      "src": "audio/demo-shan-hai/s0007.wav"
+    },
+    {
+      "id": "s0008",
+      "para": 5,
+      "cpStart": 0,
+      "cpEnd": 44,
+      "text": "所以这本书的每一段落都有稳定的编号，位置用段落号加段内 Unicode 码点偏移来记录。",
+      "src": "audio/demo-shan-hai/s0008.wav"
+    },
+    {
+      "id": "s0009",
+      "para": 5,
+      "cpStart": 44,
+      "cpEnd": 73,
+      "text": "你把字号调大，行数变了、页数变了，但你读的还是原来那句话。",
+      "src": "audio/demo-shan-hai/s0009.wav"
+    },
+    {
+      "id": "s0010",
+      "para": 6,
+      "cpStart": 0,
+      "cpEnd": 34,
+      "text": "标题也有脾气：它至少要和正文的第一行待在同一页，不能孤零零挂在页尾。",
+      "src": "audio/demo-shan-hai/s0010.wav"
+    },
+    {
+      "id": "s0011",
+      "para": 6,
+      "cpStart": 34,
+      "cpEnd": 65,
+      "text": "实在排不下时，阅读器应当坦白地说“现在不能分页”，而不是硬凑。",
+      "src": "audio/demo-shan-hai/s0011.wav"
+    },
+    {
+      "id": "s0012",
+      "para": 7,
+      "cpStart": 0,
+      "cpEnd": 9,
+      "text": "第二章 字符的边界",
+      "src": "audio/demo-shan-hai/s0012.wav"
+    },
+    {
+      "id": "s0013",
+      "para": 8,
+      "cpStart": 0,
+      "cpEnd": 11,
+      "text": "这一章专门为难断行器。",
+      "src": "audio/demo-shan-hai/s0013.wav"
+    },
+    {
+      "id": "s0014",
+      "para": 8,
+      "cpStart": 11,
+      "cpEnd": 64,
+      "text": "先看组合字符：café 里的 é 是 e 加组合尖音符，两个码点、一个显示字素，断行时绝不能从中间劈开。",
+      "src": "audio/demo-shan-hai/s0014.wav"
+    },
+    {
+      "id": "s0015",
+      "para": 9,
+      "cpStart": 0,
+      "cpEnd": 34,
+      "text": "再看表情符号：👨‍👩‍👧‍👦 是四个人形加三个连接符拼成的一个字素；",
+      "src": "audio/demo-shan-hai/s0015.wav"
+    },
+    {
+      "id": "s0016",
+      "para": 9,
+      "cpStart": 34,
+      "cpEnd": 49,
+      "text": "旗帜 🇨🇳 是两个区域指示符；",
+      "src": "audio/demo-shan-hai/s0016.wav"
+    },
+    {
+      "id": "s0017",
+      "para": 9,
+      "cpStart": 49,
+      "cpEnd": 65,
+      "text": "按键 1️⃣ 是数字加闭合键帽。",
+      "src": "audio/demo-shan-hai/s0017.wav"
+    },
+    {
+      "id": "s0018",
+      "para": 9,
+      "cpStart": 65,
+      "cpEnd": 88,
+      "text": "它们都由多个码点组成，却必须作为一个整体换行。",
+      "src": "audio/demo-shan-hai/s0018.wav"
+    },
+    {
+      "id": "s0019",
+      "para": 10,
+      "cpStart": 0,
+      "cpEnd": 24,
+      "text": "天城文 हिन्दी 里的结合辅音同样不可拆分；",
+      "src": "audio/demo-shan-hai/s0019.wav"
+    },
+    {
+      "id": "s0020",
+      "para": 10,
+      "cpStart": 24,
+      "cpEnd": 73,
+      "text": "阿拉伯文 عربي 从右向左书写，混排在中文里时，双向算法负责显示顺序，而码点顺序始终是逻辑顺序。",
+      "src": "audio/demo-shan-hai/s0020.wav"
+    },
+    {
+      "id": "s0021",
+      "para": 11,
+      "cpStart": 0,
+      "cpEnd": 35,
+      "text": "English words interleave with 中文标点。",
+      "src": "audio/demo-shan-hai/s0021.wav"
+    },
+    {
+      "id": "s0022",
+      "para": 11,
+      "cpStart": 35,
+      "cpEnd": 79,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "src": "audio/demo-shan-hai/s0022.wav"
+    },
+    {
+      "id": "s0023",
+      "para": 11,
+      "cpStart": 79,
+      "cpEnd": 118,
+      "text": " 断行以显示字素为最小单位，同一段文字、同一套就绪字体，断行结果必须确定一致。",
+      "src": "audio/demo-shan-hai/s0023.wav"
+    },
+    {
+      "id": "s0024",
+      "para": 12,
+      "cpStart": 0,
+      "cpEnd": 9,
+      "text": "第三章 空段与长段",
+      "src": "audio/demo-shan-hai/s0024.wav"
+    },
+    {
+      "id": "s0025",
+      "para": 13,
+      "cpStart": 0,
+      "cpEnd": 10,
+      "text": "这一章先留几个空段。",
+      "src": "audio/demo-shan-hai/s0025.wav"
+    },
+    {
+      "id": "s0026",
+      "para": 13,
+      "cpStart": 10,
+      "cpEnd": 46,
+      "text": "空段不是错误，它占一行的高度，位置锚点（段号, 0）应当落在那行空行上。",
+      "src": "audio/demo-shan-hai/s0026.wav"
+    },
+    {
+      "id": "s0027",
+      "para": 15,
+      "cpStart": 0,
+      "cpEnd": 43,
+      "text": "此段将在 v2 版本中被删除：在它上面加书签，再导入 v2，书签应当提示“无法定位”。",
+      "src": "audio/demo-shan-hai/s0027.wav"
+    },
+    {
+      "id": "s0028",
+      "para": 17,
+      "cpStart": 0,
+      "cpEnd": 16,
+      "text": "空段之后，是那块著名的“长段”。",
+      "src": "audio/demo-shan-hai/s0028.wav"
+    },
+    {
+      "id": "s0029",
+      "para": 17,
+      "cpStart": 16,
+      "cpEnd": 54,
+      "text": "请在它中间任意位置夹书签，然后改字号、改窗口宽度，看看高亮的是不是同一个字。",
+      "src": "audio/demo-shan-hai/s0029.wav"
+    },
+    {
+      "id": "s0030",
+      "para": 18,
+      "cpStart": 0,
+      "cpEnd": 95,
+      "text": "这是本书最长的一段（第1节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0030.wav"
+    },
+    {
+      "id": "s0031",
+      "para": 18,
+      "cpStart": 95,
+      "cpEnd": 190,
+      "text": "这是本书最长的一段（第2节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0031.wav"
+    },
+    {
+      "id": "s0032",
+      "para": 18,
+      "cpStart": 190,
+      "cpEnd": 285,
+      "text": "这是本书最长的一段（第3节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0032.wav"
+    },
+    {
+      "id": "s0033",
+      "para": 18,
+      "cpStart": 285,
+      "cpEnd": 380,
+      "text": "这是本书最长的一段（第4节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0033.wav"
+    },
+    {
+      "id": "s0034",
+      "para": 18,
+      "cpStart": 380,
+      "cpEnd": 475,
+      "text": "这是本书最长的一段（第5节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0034.wav"
+    },
+    {
+      "id": "s0035",
+      "para": 18,
+      "cpStart": 475,
+      "cpEnd": 570,
+      "text": "这是本书最长的一段（第6节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0035.wav"
+    },
+    {
+      "id": "s0036",
+      "para": 18,
+      "cpStart": 570,
+      "cpEnd": 665,
+      "text": "这是本书最长的一段（第7节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0036.wav"
+    },
+    {
+      "id": "s0037",
+      "para": 18,
+      "cpStart": 665,
+      "cpEnd": 760,
+      "text": "这是本书最长的一段（第8节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0037.wav"
+    },
+    {
+      "id": "s0038",
+      "para": 18,
+      "cpStart": 760,
+      "cpEnd": 855,
+      "text": "这是本书最长的一段（第9节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0038.wav"
+    },
+    {
+      "id": "s0039",
+      "para": 18,
+      "cpStart": 855,
+      "cpEnd": 951,
+      "text": "这是本书最长的一段（第10节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0039.wav"
+    },
+    {
+      "id": "s0040",
+      "para": 18,
+      "cpStart": 951,
+      "cpEnd": 1047,
+      "text": "这是本书最长的一段（第11节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0040.wav"
+    },
+    {
+      "id": "s0041",
+      "para": 18,
+      "cpStart": 1047,
+      "cpEnd": 1143,
+      "text": "这是本书最长的一段（第12节），它存在的意义是跨页：无论窗口多矮、字号多大，它都会自然地从一个页面延续到下一个页面，而你在段落正中夹进一枚书签，改动字号或窗口宽度之后，仍然应当回到这同一个字。",
+      "src": "audio/demo-shan-hai/s0041.wav"
+    },
+    {
+      "id": "s0042",
+      "para": 19,
+      "cpStart": 0,
+      "cpEnd": 5,
+      "text": "长段结束。",
+      "src": "audio/demo-shan-hai/s0042.wav"
+    },
+    {
+      "id": "s0043",
+      "para": 19,
+      "cpStart": 5,
+      "cpEnd": 60,
+      "text": "如果你是从章首直接点“章末”跳过来的，可能注意到：正式页边界要等排版从章首一路排到这里才确定，跳未排区必须等。",
+      "src": "audio/demo-shan-hai/s0043.wav"
+    },
+    {
+      "id": "s0044",
+      "para": 20,
+      "cpStart": 0,
+      "cpEnd": 9,
+      "text": "第四章 窗口与回退",
+      "src": "audio/demo-shan-hai/s0044.wav"
+    },
+    {
+      "id": "s0045",
+      "para": 21,
+      "cpStart": 0,
+      "cpEnd": 63,
+      "text": "把窗口拖到极窄：当行宽窄到容不下一个完整字素，或页高容不下“标题加正文首行”，分页就失去意义，阅读器会转为连续阅读并说明原因。",
+      "src": "audio/demo-shan-hai/s0045.wav"
+    },
+    {
+      "id": "s0046",
+      "para": 22,
+      "cpStart": 0,
+      "cpEnd": 60,
+      "text": "连续阅读不是失败，而是一种诚实的降级：位置仍然按段落号与码点记录，等窗口恢复、字体就绪，分页会按同一套断行规则重新计算。",
+      "src": "audio/demo-shan-hai/s0046.wav"
+    },
+    {
+      "id": "s0047",
+      "para": 23,
+      "cpStart": 0,
+      "cpEnd": 4,
+      "text": "全書完。",
+      "src": "audio/demo-shan-hai/s0047.wav"
+    },
+    {
+      "id": "s0048",
+      "para": 23,
+      "cpStart": 4,
+      "cpEnd": 9,
+      "text": "谢谢阅读。",
+      "src": "audio/demo-shan-hai/s0048.wav"
+    }
+  ]
+}

@@ -613,6 +613,11 @@ export class ReaderStore {
     return this.model?.paraIdx.has(para) ?? false;
   }
 
+  /** 段落号 → 章下标（句级跟读按章组队用） */
+  chapterIndexOf(para: number): number | undefined {
+    return this.model?.chapterOfPara.get(para);
+  }
+
   private async refreshBooksMeta(): Promise<void> {
     const books = await db.listBooks();
     this.state.booksMeta = books.map((b) => ({ id: b.id, title: b.title, edition: b.edition }));
